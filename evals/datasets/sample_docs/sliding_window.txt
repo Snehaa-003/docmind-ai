@@ -1,0 +1,8 @@
+Longest Substring Without Repeating Characters:
+Given a string S, find the length of the longest substring without repeating characters.
+
+Brute Force Approach:
+Enumerate all substrings with two nested loops and track visited characters using a 256-entry hash array. Time complexity is O(N^2) and space complexity is O(256).
+
+Optimal Sliding Window Approach:
+Use two pointers l (left) and r (right) representing the active window [l, r], plus a last-seen index array of size 256 initialized to -1. Whenever s[r] was previously seen inside [l, r], advance l to last_seen[s[r]] + 1, update last_seen[s[r]] = r, and track max(r - l + 1). Time complexity is O(N) and space complexity is O(256).

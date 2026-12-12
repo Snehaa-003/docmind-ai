@@ -1,0 +1,1 @@
+"""Replaceable reranker adapters."""

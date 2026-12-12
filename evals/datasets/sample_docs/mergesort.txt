@@ -1,0 +1,6 @@
+Merge Sort is a divide-and-conquer sorting algorithm. It recursively splits the array into two halves until the base case low >= high (a single element or empty range) is reached, then merges both sorted halves bottom-up using two pointers and a temporary array.
+
+Complexity:
+- Time complexity: O(n log n) across all cases because splitting takes log n levels and merging takes O(n) work per level.
+- Space complexity: O(n) auxiliary space due to the temporary array used during merge(). It is not an in-place sort.
+- Stability: Merge Sort is a stable sort because equal elements are taken from the left half first, preserving relative order.
